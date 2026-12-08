@@ -31,6 +31,15 @@ const home = withBase();
     <meta property="og:locale" content="zh_CN" />
     {canonical && <meta property="og:url" content={canonical} />}
     <link rel="icon" href={withBase("favicon.svg")} type="image/svg+xml" />
+    <script is:inline>
+      var _hmt = _hmt || [];
+      (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?bdbac650b23862c927aeceb86de99cfa";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+      })();
+    </script>
   </head>
   <body>
     <a class="skip" href="#content">跳到正文</a>
